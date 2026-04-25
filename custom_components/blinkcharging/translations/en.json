@@ -1,0 +1,64 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "username": "Email / EV portal username",
+          "password": "Password"
+        },
+        "description": "Sign in with your eva.blinkcharging.be portal credentials."
+      },
+      "reauth_confirm": {
+        "data": {
+          "password": "Password"
+        },
+        "description": "Re-enter the password for {username}."
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid credentials.",
+      "cannot_connect": "Could not connect to the portal.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This account is already configured.",
+      "wrong_account": "The credentials are for a different account."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "online": { "name": "Online" },
+      "plugged": { "name": "Plugged in" },
+      "charging": { "name": "Charging" },
+      "problem": { "name": "Problem" }
+    },
+    "sensor": {
+      "connector_state": {
+        "name": "Connector state",
+        "state": {
+          "available": "Available",
+          "occupied": "Occupied",
+          "reserved": "Reserved",
+          "unavailable": "Unavailable",
+          "faulted": "Faulted"
+        }
+      },
+      "session_state": {
+        "name": "Session state",
+        "state": {
+          "parking": "Parking",
+          "charging": "Charging",
+          "finished": "Finished",
+          "suspended": "Suspended"
+        }
+      },
+      "total_energy": { "name": "Total energy" },
+      "current_power": { "name": "Current power" },
+      "session_energy": { "name": "Session energy" },
+      "session_started": { "name": "Session started" },
+      "connector_current_limit": { "name": "Connector current limit" },
+      "connector_voltage": { "name": "Connector voltage" },
+      "online_state_datetime": { "name": "Last seen online" }
+    }
+  }
+}
